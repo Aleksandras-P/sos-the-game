@@ -1,0 +1,651 @@
+@import "_variables.scss";
+@import "_mixins.scss";
+
+body {
+  margin: 0;
+  font-family: "Open Sans", sans-serif;
+  height: 100vh;
+  background-color: #080a0b;
+}
+
+header {
+  height: 100%;
+  background: radial-gradient(
+      189.96% 61.18% at 50% 38.82%,
+      rgba(255, 181, 72, 0) 0%,
+      rgba(52, 44, 29, 0) 73.22%,
+      #08090a 99.74%
+    ),
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("/imgs/header-bg.jpg");
+  background-position: bottom;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+
+.relative {
+  position: relative;
+}
+
+h1 {
+  @include font(500, 80px, 100%, 3px, $color-white);
+}
+
+h2 {
+  @include font(500, 36px, 100%, 2px, $color-orange);
+}
+
+h3 {
+  @include font(500, 24px, 100%, 2px, $color-white);
+}
+
+p {
+  @include font(200, 18px, 22px, 0px, $color-white);
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Bebas Neue", sans-serif;
+}
+
+.burger-menu {
+  display: none;
+}
+
+.logo-img {
+  height: 93px;
+  width: 87px;
+}
+
+.page-links ul {
+  list-style: none;
+}
+
+.page-links-footer ul {
+  list-style: none;
+}
+.dropdown-toggle,
+.dropdown-item,
+.page-links a {
+  @include font(700, 14px, 100%, 10%, $color-white);
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.page-links-footer a {
+  @include font(700, 14px, 100%, 10%, $color-white);
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.page-links a:hover {
+  color: $color-orange;
+}
+
+.page-links-footer a:hover {
+  color: $color-orange;
+}
+
+.dropdown-item:hover {
+  background: none;
+  color: $color-orange;
+}
+
+.language-selector {
+  border-right: 0.87px solid #ffffff71;
+}
+
+.dropdown-toggle {
+  background: none;
+  border: none;
+}
+
+.dropdown-menu {
+  background: #000000bf;
+}
+
+nav i {
+  color: $color-orange;
+  font-size: 27px;
+}
+
+nav i:hover {
+  opacity: 0.8;
+}
+
+.header-text h3 {
+  padding: 20px 0;
+}
+
+.primary-btn {
+  @include font(700, 16px, 100%, 0px, $color-dark);
+  text-decoration: none;
+  background: linear-gradient($color-orange, #f3af34);
+  border-radius: 4px;
+  padding: 10px 15px;
+}
+
+.primary-btn:hover {
+  opacity: 0.8;
+}
+
+.primary-btn span {
+  border-left: 1px solid $color-dark;
+  padding-left: 10px;
+  margin-left: 10px;
+}
+
+.header-stroke p {
+  @include font(700, 14px, 100%, 10%, $color-white);
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.header-stroke i {
+  margin: 0;
+  font-size: 25px;
+  color: $color-white;
+}
+
+.header-stroke i:hover {
+  opacity: 0.8;
+}
+
+#about-section {
+  background: radial-gradient(
+      136.03% 54.57% at 50% 48.04%,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(0, 0, 0, 0) 60.63%,
+      #080a0b 99.74%
+    ),
+    linear-gradient(0deg, rgba(9, 10, 12, 0.9), rgba(9, 10, 12, 0.9)),
+    url("/imgs/about-bg.png");
+  background-position: top;
+  background-position-x: left;
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+
+#about-section h1 {
+  border-bottom: 2px solid rgba(255, 255, 255, 1);
+  padding-bottom: 30px;
+  width: 90%;
+}
+
+#about-section p {
+  font-weight: 300;
+  padding: 20px;
+  text-align: left;
+  width: 65%;
+}
+
+.span-underline {
+  border-bottom: 5px solid $color-orange;
+}
+
+#features-section {
+  height: 100vh;
+  width: 100%;
+}
+
+.features-image {
+  width: 100%;
+  background: radial-gradient(
+      34.64% 65.66% at 73.36% 41.9%,
+      rgba(255, 255, 255, 0.1) 0%,
+      rgba(0, 0, 0, 0) 19.2%,
+      rgba(4, 5, 6, 0.7) 47.48%,
+      #080a0b 99.74%
+    ),
+    linear-gradient(0deg, rgba(9, 10, 12, 0.9), rgba(9, 10, 12, 0.1)),
+    url("/imgs/features-img.jpg");
+  background-repeat: no-repeat;
+  background-position: right;
+  background-size: 190%;
+}
+
+.flip-background {
+  transform: scaleX(-1);
+}
+
+.features-image-box {
+  height: 100%;
+  width: 50%;
+}
+
+.circle {
+  height: 14px;
+  width: 14px;
+  border: 1px solid $color-white;
+  border-radius: 50%;
+  position: absolute;
+  left: -2px;
+}
+
+.first-circle {
+  top: 0px;
+  background: $color-white;
+}
+
+.second-circle {
+  top: 49.5%;
+}
+
+.third-circle {
+  top: 80%;
+}
+
+.first-feature {
+  border-left: 2px solid rgba(255, 255, 255, 1);
+  width: 50%;
+}
+
+#requirements-section {
+  height: 100vh;
+  background: radial-gradient(
+      33.94% 46.58% at 70.14% 64.4%,
+      rgba(255, 255, 255, 0) 3.36%,
+      rgba(0, 0, 0, 0) 19.22%,
+      #080a0b 99.74%
+    ),
+    linear-gradient(0deg, rgba(9, 10, 12, 0.3), rgba(9, 10, 12, 0.3)),
+    url("/imgs/requirements-bg.png");
+  background-size: 120%;
+  background-repeat: no-repeat;
+}
+
+.requirements-box {
+  background: url("/imgs/requirements-box.png");
+  background-repeat: no-repeat;
+  width: 50%;
+}
+
+.requirements-box h3 {
+  color: $color-orange;
+}
+
+.absolute {
+  position: absolute;
+}
+
+.requirement-table-piece-y {
+  top: 0px;
+  left: 47%;
+  height: 53%;
+  overflow: hidden;
+}
+
+.requirement-table-piece-x {
+  left: 0px;
+  top: 25%;
+  width: 100%;
+  overflow: hidden;
+}
+
+.requirement-table-piece-x2 {
+  left: 0px;
+  top: 50%;
+  width: 100%;
+  overflow: hidden;
+}
+
+#quotes-section {
+  background: radial-gradient(
+      51.2% 81.82% at 54.87% 84.17%,
+      rgba(0, 0, 0, 0) 0%,
+      rgba(9, 10, 12, 0) 52.5%,
+      #090a0c 100%
+    ),
+    linear-gradient(0deg, rgba(9, 10, 12, 0.5), rgba(9, 10, 12, 0.5)),
+    url("/imgs/quotes-bg.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.quotes-box {
+  background: $color-transparent;
+  border-radius: 10px;
+  padding: 15px;
+  width: 55%;
+}
+
+.first-box {
+  left: 15%;
+}
+
+.third-box {
+  left: 5%;
+}
+
+.profile-img {
+  position: absolute;
+  height: 62px;
+  border-radius: 50%;
+}
+
+.profile-img-border {
+  position: absolute;
+  left: 20px;
+}
+
+.profile-description h3 {
+  color: $color-orange;
+}
+
+.quote-date,
+.profile-description p,
+i {
+  color: $color-gray;
+}
+
+#subscribe-section {
+  height: 100vh;
+  background: (0deg, rgba(9, 10, 12, 0.9), rgba(9, 10, 12, 0.9));
+}
+
+.subscribe-section-image {
+  background: radial-gradient(
+      30.43% 40.19% at 70% 50%,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(0, 0, 0, 0.7) 46.15%,
+      #080a0b 99.74%
+    ),
+    url("/imgs/subscribe-bg.png");
+  background-size: 210%;
+  background-position: right;
+  background-repeat: no-repeat;
+  transform: scaleX(-1);
+}
+
+.subscription input {
+  background: $color-transparent;
+  padding: 20px;
+  border-radius: 4px;
+  color: $color-orange;
+  border: none;
+}
+
+.subscription input::placeholder {
+  @include font(300, 14px, 100%, 0px, $color-gray);
+}
+
+.subscription button {
+  border: none;
+}
+
+footer nav {
+  border-bottom: 1px solid $color-transparent;
+}
+
+footer i {
+  color: $color-white;
+}
+
+.bi-facebook:hover {
+  color: blue;
+}
+
+.bi-twitter:hover {
+  color: rgb(19, 187, 243);
+}
+
+.bi-youtube:hover {
+  color: red;
+}
+
+.bi-twitch:hover {
+  color: purple;
+}
+
+#footer-copyright a,
+p {
+  text-decoration: none;
+  @include font(700, 14px, 100%, 10%, $color-white);
+}
+
+#footer-copyright a:hover {
+  opacity: 0.8;
+}
+
+// Media @
+
+@media (max-width: 600px) {
+  body {
+    height: 40vh;
+  }
+
+  h1 {
+    @include font(500, 33px, 100%, 3px, $color-white);
+  }
+
+  h2 {
+    @include font(500, 21px, 100%, 2px, $color-orange);
+  }
+
+  h3 {
+    @include font(500, 18px, 100%, 2px, $color-white);
+  }
+
+  p {
+    @include font(200, 14px, 16px, 0px, $color-white);
+  }
+
+  .page-links {
+    display: none;
+  }
+
+  .header {
+    background-position: center;
+    background-size: cover;
+  }
+
+  .header-icons a {
+    display: none;
+  }
+
+  .burger-menu {
+    display: inline;
+  }
+
+  .logo-img {
+    height: 33px;
+    width: 33px;
+  }
+
+  .header-stroke {
+    display: none;
+  }
+
+  #about-section p {
+    width: 100%;
+  }
+
+  #about-section img {
+    width: 90%;
+  }
+
+  #features-section {
+    height: 70vh;
+  }
+
+  .features-image-box {
+    width: 100%;
+  }
+
+  .features-image {
+    width: 100%;
+    height: 100%;
+    background-size: 250%;
+    background-position: right;
+  }
+
+  .first-feature {
+    width: 100%;
+  }
+
+  .second-circle {
+    top: 52.5%;
+  }
+
+  #requirements-section {
+    background-position: bottom;
+  }
+
+  .requirements-box {
+    margin-top: 20px;
+    width: 95%;
+    background-size: 100%;
+  }
+
+  .requirement-table-piece-x,
+  .requirement-table-piece-x2 {
+    width: 99.5%;
+  }
+
+  .quotes-box {
+    width: 100%;
+  }
+
+  .quotes-container {
+    margin-top: 40px;
+  }
+
+  .first-box,
+  .third-box {
+    left: 0;
+  }
+
+  #subscribe-section {
+    height: 65vh;
+  }
+
+  .subscribe-section-image {
+    background-size: 300%;
+  }
+  .subscription {
+    width: 80%;
+  }
+
+  #footer-copyright p {
+    display: none;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  body {
+    height: 50vh;
+  }
+
+  h1 {
+    @include font(500, 48px, 100%, 3px, $color-white);
+  }
+
+  h2 {
+    @include font(500, 28px, 100%, 2px, $color-orange);
+  }
+
+  h3 {
+    @include font(500, 20px, 100%, 2px, $color-white);
+  }
+
+  p {
+    @include font(200, 16px, 18px, 0px, $color-white);
+  }
+
+  .page-links {
+    display: none;
+  }
+
+  .header {
+    background-position: center;
+    background-size: cover;
+  }
+
+  .header-icons a {
+    display: none;
+  }
+
+  .burger-menu {
+    display: inline;
+  }
+
+  .logo-img {
+    height: 66px;
+    width: 66px;
+  }
+
+  .header-stroke {
+    display: none;
+  }
+
+  #about-section p {
+    width: 100%;
+  }
+
+  #about-section img {
+    width: 90%;
+  }
+
+  .features-image-box {
+    width: 100%;
+  }
+
+  .features-image {
+    width: 100%;
+    height: 100%;
+    background-size: 250%;
+    background-position: right;
+  }
+
+  .first-feature {
+    width: 100%;
+  }
+
+  .second-circle {
+    top: 53.5%;
+  }
+
+  #requirements-section {
+    background-position: bottom;
+  }
+
+  .requirements-box {
+    margin-top: 20px;
+    width: 90%;
+    background-size: 90%;
+  }
+
+  .requirement-table-piece-x,
+  .requirement-table-piece-x2 {
+    width: 89.5%;
+  }
+
+  .quotes-box {
+    width: 100%;
+  }
+
+  .quotes-container {
+    margin-top: 40px;
+  }
+
+  .first-box,
+  .third-box {
+    left: 0;
+  }
+
+  #subscribe-section {
+    height: 65vh;
+  }
+
+  .subscribe-section-image {
+    background-size: 300%;
+  }
+  .subscription {
+    width: 80%;
+  }
+
+  #footer-copyright p {
+    display: none;
+  }
+}
